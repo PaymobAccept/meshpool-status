@@ -1,7 +1,7 @@
 url: https://llm.meshpool.ai/v1/models
-status: up
-code: 401
-responseTime: 189
-lastUpdated: 2026-12-03T23:13:33.271Z
+status: down
+code: 502
+responseTime: 83
+lastUpdated: 2026-12-04T18:28:57.388Z
 startTime: 2026-11-17T12:51:58.175Z
 generator: Upptime <https://github.com/upptime/upptime>
