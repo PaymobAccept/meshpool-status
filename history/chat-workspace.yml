@@ -1,7 +1,7 @@
 url: https://chat.meshpool.ai
-status: up
-code: 200
-responseTime: 587
-lastUpdated: 2026-12-24T23:08:42.015Z
+status: down
+code: 502
+responseTime: 201
+lastUpdated: 2026-12-25T20:20:51.948Z
 startTime: 2026-11-17T12:51:56.861Z
 generator: Upptime <https://github.com/upptime/upptime>
